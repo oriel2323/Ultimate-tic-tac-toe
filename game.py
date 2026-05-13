@@ -153,7 +153,7 @@ def checkSeq(s,r1,c1,r2,c2):
 # Helper function: checks the status of one small board.
 def checkSmallBoard(s, boardNum):
 
-     # Find the top-left cell of the small board
+    #Find the top-left cell of the small board
     startRow = (boardNum // 3) * 3
     startCol = (boardNum % 3) * 3
 
@@ -388,6 +388,7 @@ def getNext(s):
 
                 #Create a new state for every legal move
                 if s[0][r][c] == 0:
+                    #Copy the current state before trying this possible move
                     newState = copy.deepcopy(s)
                     makeMove(newState, r, c)
                     nextStates += [newState]
